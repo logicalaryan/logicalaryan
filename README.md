@@ -99,16 +99,9 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎙️ AI Voice Healthcare Agent</h3>
-      <p>Real-time conversational agent powered by Retell AI. Automates patient interactions, handles appointment scheduling workflows, dynamic department routing, and structured healthcare data retrieval over phone lines.</p>
-      <div align="center">
-        <a href="https://github.com/logicalaryan/YOUR_REPO_NAME"><img src="https://img.shields.io/badge/View_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" /></a>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💼 Custom CRM Platform</h3>
-      <p>Full-stack React CRM platform with Keycloak integration for secure access control. Features comprehensive database design for lead generation, custom entity modeling, and robust RESTful API integration for scalable management workflows.</p>
+    <td colspan="2" valign="top">
+      <h3 align="center">✈️ AI Travel Planner Agent</h3>
+      <p>An AI-powered travel planning agent that turns destination, dates, budget, and personal interests into a tailored itinerary, helping travelers organize trips around their preferences.</p>
       <div align="center">
         <a href="https://github.com/logicalaryan/YOUR_REPO_NAME"><img src="https://img.shields.io/badge/View_Code-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF" /></a>
       </div>
